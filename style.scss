@@ -1,38 +1,92 @@
-*{
-
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-h2{
-    color: red;
-}
-header{
-    background-color: yellow;
-    width: 100%;
-    display: flex; // ativa as caixas flexiveis
-    justify-content: flex-start; // padrão dos itens que são postos no eixo principal
-    justify-content: flex-end; // itens são postos no final do eixo principal
-    justify-content: center;// os itens são colocados no meio d eixo principal 
-    justify-content: space-around;// o espaço do vazio do primeiro e ultimo são a metade do valor do meio
-   // justify-content: space-evenly; // o mesmo espaçamento entre os itens
-   // justify-content: space-between; // o primeiro e o ultimo item ficam ao final 
-   height:20vh;
-   align-items: flex-start; //Padrão. Os itens são postos no começo do eixo y( vrtical )
-   align-items: flex-end; // Iten são postos no final do eixo y ( vertical)
-   align-items: center;// Itens são postos no eixo , centro
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-h1{
-border: solid red;
+header {
+  width: 100%;
+  background-color:white;
+  display: flex; //Ativa as caixas flexíveis
+  justify-content: flex-start; //É o padrão. Os itens são postos no começo do eixo principal.
+  justify-content: flex-end; //Os itens são postos no final do eixo principal.
+  justify-content: center; //Os itens são postos no meio do eixo principal.
+  justify-content: space-around; //O primeiro espaço vazio e o último são iguais.
+  // justify-content: space-evenly; //O mesmo espaçamento entre os itens.
+  // justify-content: space-between; // O primeiro item fica no começo do eixo e o último item fica no final do eixo.
+  height: 15vh;
+  align-items: flex-start; //Padrão. Os itens são postos no começo do eixo Y (vertical)
+  align-items: flex-end; //Os itens são postos no final do eixo Y (vertical)
+  align-items: center; //Os itens são postos no meio do eixo Y (vertical)
 }
-nav{
-    border: solid green;
+
+h1 {
+  border: solid red;
+}
+
+nav {
+  border: solid rgb(14, 196, 29);
+  display: flex;
+  justify-content: space-evenly;
+  //justify-content: space-between;
+  width: 40%;
+  
+}
+
+a {
+  text-decoration: none;
+  font-size: 1.5rem;
+  color: red;
+}
+
+.produtosDisponiveis {
+  background-color: rgb(203, 244, 230);
+  height: 85vh;
+  display: flex;
+  justify-content: space-evenly;
+  justify-content: space-between;
+  justify-content: space-around;
+  align-items: flex-end;
+  align-items: flex-start;
+  align-items: center;
+
+  article {
+    border: solid red;
+    width: 20%;
+    height: 60vh;
     display: flex;
-    justify-content: space-evenly;
-    width: 50%
-}
-a{
-    text-decoration: none;
-    font-size: 1.5rem
+    //  flex-direction: row; //Padrão (fileira). Os itens são organizados em forma de linha da esquerda para a direita.
+    // flex-direction: row-reverse; //Os itens são organizados em forma de linha (fileira) da direita para a esquerda.
+    flex-direction: column; //Os itens são organizados em coluna, de cima para baixo.
+    // flex-direction: column-reverse; //Os itens são organizados em forma de colunas iniciando de baixo para cima.
+
+    //justify-content: center;
+    //justify-content: space-evenly;
+    //justify-content: space-around;
+    justify-content: space-between;
+
+    align-items: center;
+    //align-items: flex-start;
+    //align-items: flex-end;
+
+    img {
+      width: 100%;
+      height: 30vh;
+      border: solid;
+    }
+
+    button {
+      width: 45%;
+      height: 5vh;
+      cursor: pointer;
+      //padding-top: 2rem;
+      //padding-left: 2rem;
+      margin-bottom: 1rem;
+      background-color: #16a34a;
+      color: #ffffff;
+      font-weight: 900;
+      border-radius: 15px;
+      font-size: 1.2rem;
+    }
+  }
 }
