@@ -91,4 +91,38 @@ a {
   font-weight: 900;
   border-radius: 15px;
   font-size: 1.2rem;
+}
+
+@media (max-width: 500px) {
+  header {
+    display: flex;
+    flex-direction: column;
+    height: 20vh;
+  }
+  .caixaLogo {
+    border: solid;
+    width: 70%;
+  }
+  nav {
+    border: solid;
+    width: 100%;
+  }
+  nav a {
+    font-size: 0.8rem;
+  }
+  nav .btnVerdeHeader {
+    font-size: 0.8rem;
+  }
+  .produtosDisponiveis {
+    flex-direction: column;
+  }
+  .produtosDisponiveis article {
+    width: 80%;
+    text-align: center;
+  }
+  .produtosDisponiveis article button {
+    font-size: 0.9ram;
+    width: 70%;
+    font-weight: 400;
+  }
 }/*# sourceMappingURL=style.css.map */

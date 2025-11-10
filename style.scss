@@ -131,3 +131,40 @@ section{
     }
   }
 }
+
+
+
+@media(max-width: 500px){
+header{
+  display: flex; 
+  flex-direction: column;
+  height: 20vh;
+}
+.caixaLogo{
+  border: solid;
+  width: 70%;
+}
+nav{
+  border: solid;
+  width: 100%;
+
+  a{
+    font-size: 0.8rem;
+  }
+  .btnVerdeHeader{
+    font-size: 0.8rem;
+  }
+}
+.produtosDisponiveis{
+  flex-direction: column;
+article{
+  width: 80%;
+  text-align: center;
+  button{
+    font-size: 0.9ram;
+    width: 70%;
+    font-weight: 400;
+  }
+}
+}
+}
